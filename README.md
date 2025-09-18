@@ -66,7 +66,7 @@ npm run preview
 The project is hosted on **Vercel/Netlify** for live preview.  
 
 - **GitHub Repository:** [Repo Link](https://github.com/<your-username>/<your-repo-name>)  
-- **Live Demo:** [Hosted Link](https://<your-project>.vercel.app)  
+- **Live Demo:** [Hosted Link](https://pageauth.netlify.app/) 
 
 ---
 
